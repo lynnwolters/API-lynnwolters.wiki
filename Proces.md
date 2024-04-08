@@ -54,3 +54,6 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ## Design
 
+# Week 2
+
+## API in project zetten
