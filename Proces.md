@@ -50,7 +50,11 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 - Superfoodie
 - Nourishing Approach
 
+## Styleguide
+
 ## Design
+
+![mockup](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/8bd5bfae-a7b0-48a3-8460-266ad7b20ad1)
 
 # Week 2
 
