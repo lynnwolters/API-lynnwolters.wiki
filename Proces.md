@@ -1,6 +1,6 @@
 # Week 1
 
-## Eerste concept
+## Eerste concept (Let's Talk Fruit)
 
 Ik ben allereerst gaan kijken naar leuke en originele API's omdat ik van te voren al had bedacht om er iets creatiefs van te maken. Ik vind design even belangrijk en leuk als development en ik wil graag beter worden in creative coding, gezien de vrijheid die bij deze opdracht wordt gegeven is dit een mooi moment om daarmee te experimenteren. De API's met de bijhorende ideeën waren als volgt: 
 
@@ -16,25 +16,25 @@ Ik ben allereerst gaan kijken naar leuke en originele API's omdat ik van te vore
 
 Ik heb uiteindelijk voor de Fruityvice API gekozen omdat ik dat het meest originele idee vond en het nuttig kan zijn, daarnaast is er veel ruimte voor creativiteit met dit onderwerp.
 
-### Functionaliteiten eerste concept
+### Functionaliteiten eerste concept (Let's Talk Fruit)
 
 * Fruit soort opzoeken
 * Eigenschappen van fruit soorten inzien
 * Ranking op eigenschappen zoals suiker, calorieën, vitamines etc.
 
-### Naam eerste concept
+### Naam eerste concept (Let's Talk Fruit)
 
 * The Fruit Basket App
 * Let's Talk Fruit ✅
 * The Digital Fruit Basket
 
-## Tweede concept
+## Tweede concept (Nutrify)
 
 Ik kwam erachter dat de Fruityvice API toch niet zoveel interessante informatie bezat. Ik miste bijvoorbeeld belangrijke dingen als vitamines, mineralen en vezels. Ik ben daarom verder gaan kijken en brainstormen naar een ander interessant idee en kwam al gauw uit op het volgende:
 
 Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zijn, zichzelf daardoor niet zo mooi vinden etc. en op een gezonde manier aan willen komen maar niet weten hoe ze dit moeten aanpakken. Hiervoor wil ik de Edamam Food and Grocery Database API gaan gebruiken. De nadruk ligt vaak op het afvallen bij veel artikelen, apps en social media waardoor het lastiger navigeren is voor iemand die graag wil aankomen. Je weet vaak niet waar je moet beginnen, wat de do's en dont's zijn en je mist de support. Ik wil hiervoor een product ontwikkelen zodat de stap minder groot wordt om eraan te beginnen en je het niet allemaal zelf op hoeft te zoeken maar dat het op één plek beschikbaar is.
 
-### Functionaliteiten tweede concept
+### Functionaliteiten tweede concept (Nutrify)
 
 * Een intro waarin alle belangrijke dingen wat betreft aankomen wordt uitgelegd (vooral de berekening voor aankomen, aanrader om calorieën bij te houden, elke week te wegen etc.)
 * Gezonde producten aanbevelen, op kunnen zoeken en lijstjes van maken
@@ -42,7 +42,7 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 * Blogs / tips 
 * Functie om producten, recepten / drankjes en blogs / tips op te slaan
 
-### Naam tweede concept
+### Naam tweede concept (Nutrify)
 
 * The Weight Gain Assistent
 * Nutrify ✅
@@ -50,24 +50,24 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 * Superfoodie
 * Nourishing Approach
 
-## Uitgebreide functionaliteiten Nutrify
+### Uitgebreide functionaliteiten tweede concept (Nutrify)
 
-### Startscherm
+#### Startscherm
 * Intro over app
 
-### Intro 1 (inleiding)
+#### Intro 1 (inleiding)
 * Blogje met de verschillende gebruikers die baat bij deze app hebben en waarom je moeite hebt met aankomen
 
-### Intro 2 (tips)
+#### Intro 2 (tips)
 * Blogje met tips
 
-### Home
+#### Home
 * Twee producten
 * Recept
 * Drankje
 * Zoekfunctie
 
-### Product pagina
+#### Product pagina
 * Foto
 * Titel
 * Ingrediënten 
@@ -75,26 +75,26 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 * Bereidingswijze
 * Opslaan 
 
-### Filteren / zoeken
+#### Filteren / zoeken
 * Filteren / zoeken op producten, recepten of drankjes 
 * Standaard lijstjes met producten, recepten of drankjes gebaseerd op bepaalde waardes (calorie, eiwit, onverzadigd vet rijk)
 
-### Opgeslagen
+#### Opgeslagen
 * Recepten, drankjes en producten die je hebt opgeslagen komen hier te staan
 * Verwijder functie
 
-### General
+#### General
 * Intro terug kijken
 * Disclaimer
 * Stijl
 * Privacy & rights
 * Meldingen
 
-## Low-fi design
+### Low-fi design tweede concept (Nutrify)
 
-## Styleguide
+### Styleguide tweede concept (Nutrify)
 
-## Hi-fi design
+### Hi-fi design tweede concept (Nutrify)
 
 # Week 2
 
