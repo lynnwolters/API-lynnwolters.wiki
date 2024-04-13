@@ -4,29 +4,29 @@
 
 Ik ben allereerst gaan kijken naar leuke en originele API's omdat ik van te voren al had bedacht om er iets creatiefs van te maken. Ik vind design even belangrijk en leuk als development en ik wil graag beter worden in creative coding, gezien de vrijheid die bij deze opdracht wordt gegeven is dit een mooi moment om daarmee te experimenteren. De API's met de bijhorende ideeën waren als volgt: 
 
-- Rijksmuseum API (elke dag een random gegenereerde galerij om de kunstwerken te ontdekken)
-- COLOURlovers API (kleur inspiratie opdoen voor bijvoorbeeld designs, interieur, schilderen etc.)
-- Unsplash API (reis inspiratie opdoen door random natuur foto's van bepaald gebied)
-- Fruityvice API (een educatieve tool om te leren over de verschillende soorten fruit)
-- Google Book API (boek aanbevelingen op basis van voorkeuren)
-- Calendarific API (feestdagen ontdekken in verschillende landen)
-- Musixmatch Developer API (quotes uit songteksten halen)
-- TVmaze API (eigen blog over favo series)
-- Edamam Food and Grocery Database API (nutrition app)
+* Rijksmuseum API (elke dag een random gegenereerde galerij om de kunstwerken te ontdekken)
+* COLOURlovers API (kleur inspiratie opdoen voor bijvoorbeeld designs, interieur, schilderen etc.)
+* Unsplash API (reis inspiratie opdoen door random natuur foto's van bepaald gebied)
+* Fruityvice API (een educatieve tool om te leren over de verschillende soorten fruit)
+* Google Book API (boek aanbevelingen op basis van voorkeuren)
+* Calendarific API (feestdagen ontdekken in verschillende landen)
+* Musixmatch Developer API (quotes uit songteksten halen)
+* TVmaze API (eigen blog over favo series)
+* Edamam Food and Grocery Database API (nutrition app)
 
 Ik heb uiteindelijk voor de Fruityvice API gekozen omdat ik dat het meest originele idee vond en het nuttig kan zijn, daarnaast is er veel ruimte voor creativiteit met dit onderwerp.
 
 ### Functionaliteiten eerste concept
 
-- Fruit soort opzoeken
-- Eigenschappen van fruit soorten inzien
-- Ranking op eigenschappen zoals suiker, calorieën, vitamines etc.
+* Fruit soort opzoeken
+* Eigenschappen van fruit soorten inzien
+* Ranking op eigenschappen zoals suiker, calorieën, vitamines etc.
 
 ### Naam eerste concept
 
-- The Fruit Basket App
-- Let's Talk Fruit ✅
-- The Digital Fruit Basket
+* The Fruit Basket App
+* Let's Talk Fruit ✅
+* The Digital Fruit Basket
 
 ## Tweede concept
 
@@ -36,25 +36,65 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ### Functionaliteiten tweede concept
 
-- Een intro waarin alle belangrijke dingen wat betreft aankomen wordt uitgelegd (vooral de berekening voor aankomen, aanrader om calorieën bij te houden, elke week te wegen etc.)
-- Gezonde producten aanbevelen, op kunnen zoeken en lijstjes van maken
-- Gezonde recepten / drankjes aanbevelen, op kunnen zoeken en lijstjes van maken
-- Blogs / tips 
-- Functie om producten, recepten / drankjes en blogs / tips op te slaan
+* Een intro waarin alle belangrijke dingen wat betreft aankomen wordt uitgelegd (vooral de berekening voor aankomen, aanrader om calorieën bij te houden, elke week te wegen etc.)
+* Gezonde producten aanbevelen, op kunnen zoeken en lijstjes van maken
+* Gezonde recepten / drankjes aanbevelen, op kunnen zoeken en lijstjes van maken
+* Blogs / tips 
+* Functie om producten, recepten / drankjes en blogs / tips op te slaan
 
 ### Naam tweede concept
 
-- The Weight Gain Assistent
-- Nutrify ✅
-- Ready Set Gain
-- Superfoodie
-- Nourishing Approach
+* The Weight Gain Assistent
+* Nutrify ✅
+* Ready Set Gain
+* Superfoodie
+* Nourishing Approach
+
+## Uitgebreide functionaliteiten Nutrify
+
+### Startscherm
+* Intro over app
+
+### Intro 1 (inleiding)
+* Blogje met de verschillende gebruikers die baat bij deze app hebben en waarom je moeite hebt met aankomen
+
+### Intro 2 (tips)
+* Blogje met tips
+
+### Home
+* Twee producten
+* Recept
+* Drankje
+* Zoekfunctie
+
+### Product pagina
+* Foto
+* Titel
+* Ingrediënten 
+* Waardes
+* Bereidingswijze
+* Opslaan 
+
+### Filteren / zoeken
+* Filteren / zoeken op producten, recepten of drankjes 
+* Standaard lijstjes met producten, recepten of drankjes gebaseerd op bepaalde waardes (calorie, eiwit, onverzadigd vet rijk)
+
+### Opgeslagen
+* Recepten, drankjes en producten die je hebt opgeslagen komen hier te staan
+* Verwijder functie
+
+### General
+* Intro terug kijken
+* Disclaimer
+* Stijl
+* Privacy & rights
+* Meldingen
+
+## Low-fi design
 
 ## Styleguide
 
-## Design
-
-![mockup](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/8bd5bfae-a7b0-48a3-8460-266ad7b20ad1)
+## Hi-fi design
 
 # Week 2
 
