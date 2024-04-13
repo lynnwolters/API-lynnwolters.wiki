@@ -92,7 +92,7 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ### Low-fi design tweede concept 
 
-![low-fi design](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/94ee4d38-b8e3-4e1b-8034-35cc461770fd)
+![low-fi design](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/4829c401-9f14-4079-b2b0-7881d535ebd9)
 
 ### Styleguide tweede concept 
 
