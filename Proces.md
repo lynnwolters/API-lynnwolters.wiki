@@ -94,8 +94,6 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ![low-fi design](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/4829c401-9f14-4079-b2b0-7881d535ebd9)
 
-### Styleguide tweede concept 
-
 ### Hi-fi design tweede concept 
 
 ![hi-fi design](https://github.com/lynnwolters/API-lynnwolters-2/assets/47858242/8900064a-27fe-443a-9164-120785978a05)
