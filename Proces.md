@@ -52,22 +52,22 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ### Uitgebreide functionaliteiten tweede concept (Nutrify)
 
-#### Startscherm
+#### Startscherm (could have)
 * Intro over app
 
-#### Intro 1 (inleiding)
+#### Intro 1 (inleiding) (should have)
 * Blogje met de verschillende gebruikers die baat bij deze app hebben en waarom je moeite hebt met aankomen
 
-#### Intro 2 (tips)
+#### Intro 2 (tips) (should have)
 * Blogje met tips
 
-#### Home
+#### Home (must have)
 * Twee producten
 * Recept
 * Drankje
 * Zoekfunctie
 
-#### Product pagina
+#### Product pagina (must have)
 * Foto
 * Titel
 * Ingrediënten 
@@ -75,15 +75,15 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 * Bereidingswijze
 * Opslaan 
 
-#### Filteren / zoeken
+#### Filteren / zoeken (must have)
 * Filteren / zoeken op producten, recepten of drankjes 
 * Standaard lijstjes met producten, recepten of drankjes gebaseerd op bepaalde waardes (calorie, eiwit, onverzadigd vet rijk)
 
-#### Opgeslagen
+#### Opgeslagen (must have)
 * Recepten, drankjes en producten die je hebt opgeslagen komen hier te staan
 * Verwijder functie
 
-#### General
+#### General (could have)
 * Intro terug kijken
 * Disclaimer
 * Stijl
