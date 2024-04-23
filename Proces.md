@@ -100,8 +100,9 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 # Week 2
 
-## Project opzettten en API testen
+## Project opzetten en API testen
 
 In week 2 ben ik begonnen met het opzetten van het project en het testen van de API. Cyd heeft mij hierbij erg goed geholpen. Ik vond het namelijk best lastig. Ik heb precies dezelfde opdracht gehad bij het vak back-end development, hier snapte ik toen echt niks van. Gelukkig door de heldere uitleg van Cyd en oefenen ben ik er nu achter. Het is eigenlijk best leuk als je eenmaal weet wat je doet. :)
 
 ## Beginnen met bouwen van de structuur
+
