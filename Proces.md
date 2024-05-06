@@ -126,5 +126,5 @@ Bij het bouwen van de HTML, CSS en JS heb ik gebruikt gemaakt van liquid layouts
 
 ## Beginnen met de back-end
 
-# Herkansing
+# Herkansingsweek
 
