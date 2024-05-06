@@ -128,13 +128,13 @@ Bij het bouwen van de HTML, CSS en JS heb ik gebruikt gemaakt van liquid layouts
 
 Vanaf week 3 ben ik begonnen met de back-end. Als eerste wou ik de homepage vullen met ingrediënten. Ik had een opzet gemaakt d.m.v. een GET request naar de API te maken en vervolgens met liquid in de HTML in te laden. Dit werkte enigszins en ik had ook customImages aan elk ingredient geplakt alleen er waren hier en daar wat problemen. Cyd heeft een soort van opzet gemaakt op basis van de code die ik al had waardoor ik weer verder kon. 
 
-### Even helemaal terug naar start
+## Even helemaal terug naar start
 
 Ik merkte al snel dat ik bij veel dingen problemen had, ik ben toen de hele server.js gaan uitpluizen zoals alle packages die worden geïmporteerd en hoe de templates worden gerenderd. Ik was dit namelijk allemaal vergeten en het was erg onduidelijk waar het allemaal goed voor was. Ik heb overal comments bij gezet en vanaf toen kon ik weer verder.
 
 <img width="637" alt="Scherm­afbeelding 2024-05-06 om 11 30 37" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/e01cd50a-454f-4f51-8f88-a99d4955de15">
 <img width="1034" alt="Scherm­afbeelding 2024-05-06 om 11 30 45" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/5e384150-6c9f-4020-b04b-7d6a89acd8a4">
 
-### Verder met de functies
+## Verder met de functies
 
 Na de opzet van Cyd en het uitpluizen van de server.js ben ik verder gegaan met uitwerken van de functies. Veel principes kwamen vaak terug zoals het parsen van de data door bijvoorbeeld van een spatie een underscore te maken of het fetchen van de data. De functies die nu in de applicatie zitten zijn de random gegenereerde ingrediënten op de homepage, het opzoeken van ingrediënten in de search bar met een autocomplete functie en de detailpagina's van de ingrediënten met daarin de bijhorende images, nutrients en eigen gemaakte labels zoals rich in protein of fiber. 
