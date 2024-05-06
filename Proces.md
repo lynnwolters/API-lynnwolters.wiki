@@ -112,4 +112,9 @@ Bij het bouwen van de HTML, CSS en JS heb ik gebruikt gemaakt van liquid layouts
 
 <img width="875" alt="Scherm­afbeelding 2024-05-06 om 11 17 05" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/13257c50-7040-44b6-8579-cc3cfe14b605">
 
+<img width="603" alt="Scherm­afbeelding 2024-05-06 om 11 18 08" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/c72a69cf-f520-424c-9f20-735376581164">
+
+# Week 3
+
+# Herkansing
 
