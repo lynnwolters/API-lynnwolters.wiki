@@ -110,11 +110,21 @@ Ik werk graag gestructureerd en ik ben daarom als eerste begonnen met het toevoe
 
 Bij het bouwen van de HTML, CSS en JS heb ik gebruikt gemaakt van liquid layouts / components, css imports / nesting en specifieke classes voor elke view. Ook heb ik een aantal JS functies geschreven op een manier dat ik ze later met elkaar kon laten communiceren (vanilla object oriented programming). Deze manier heb ik bij mijn stage bij Lama Lama geleerd en vind ik erg fijn omdat de code overzichtelijk blijft en alles netjes is gegroepeerd. 
 
+### Dit is een functie
+
 <img width="875" alt="Scherm­afbeelding 2024-05-06 om 11 17 05" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/13257c50-7040-44b6-8579-cc3cfe14b605">
+
+### Hier worden alle functies geïnitialiseerd 
 
 <img width="603" alt="Scherm­afbeelding 2024-05-06 om 11 18 08" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/c72a69cf-f520-424c-9f20-735376581164">
 
+### De app wordt bij elke load geladen
+
+<img width="402" alt="Scherm­afbeelding 2024-05-06 om 11 20 47" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/9bdb59fe-7b41-4ab5-9618-9ce932efcf02">
+
 # Week 3
+
+## Beginnen met de back-end
 
 # Herkansing
 
