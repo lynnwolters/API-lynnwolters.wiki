@@ -102,7 +102,14 @@ Een app voor mensen die moeite hebben met aankomen, ondergewicht hebben, ziek zi
 
 ## Project opzetten en API testen
 
-In week 2 ben ik begonnen met het opzetten van het project en het testen van de API. Cyd heeft mij hierbij erg goed geholpen. Ik vond het namelijk best lastig. Ik heb precies dezelfde opdracht gehad bij het vak back-end development, hier snapte ik toen echt niks van. Gelukkig door de heldere uitleg van Cyd en oefenen ben ik er nu achter. Het is eigenlijk best leuk als je eenmaal weet wat je doet. :)
+In week 2 ben ik begonnen met het opzetten van het project en het testen van de API. Cyd heeft mij hierbij erg goed geholpen. Ik vond het namelijk best lastig. Ik heb precies dezelfde opdracht gemaakt bij het vak back-end development, hier snapte ik toen echt niks van. Gelukkig snapte ik er wat meer van na de helderde uitleg van Cyd. Na deze basis ben ik begonnen aan het bouwen van het design.
 
-## Beginnen met bouwen van de structuur
+## Beginnen met het bouwen van het skelet
+
+Ik werk graag gestructureerd en ik ben daarom als eerste begonnen met het toevoegen van de HTML, CSS en JS. Dit zodat ik de server-side functies later er makkelijk aan kon koppelen en ik werk graag in een chronologische volgorde: concept > design > front-end > back-end. Achteraf gezien had ik liever deze volgorde aangenomen: concept > design > back-end > front-end. Ik merkte al gauw dat ik veel tijd kwijt was aan het concept, design en het perfectioneren van de front-end, samen met de drukte van de andere vakken en het feit dat ik de back-end kant best moeilijk vond heeft dit ervoor gezorgd dat ik moest herkansen. Dit is een les die ik voor de volgende keer meeneem, niet alleen om het binnen de deadline te halen maar ook om er een gewoonte van te maken om eerst voor de moeilijke dingen te gaan.
+
+Bij het bouwen van de HTML, CSS en JS heb ik gebruikt gemaakt van liquid layouts / components, css imports / nesting en specifieke classes voor elke view. Ook heb ik een aantal JS functies geschreven op een manier dat ik ze later met elkaar kon laten communiceren (vanilla object oriented programming). Deze manier heb ik bij mijn stage bij Lama Lama geleerd en vind ik erg fijn omdat de code overzichtelijk blijft en alles netjes is gegroepeerd. 
+
+<img width="875" alt="Scherm­afbeelding 2024-05-06 om 11 17 05" src="https://github.com/lynnwolters/API-lynnwolters/assets/47858242/13257c50-7040-44b6-8579-cc3cfe14b605">
+
 
