@@ -138,3 +138,7 @@ Ik merkte al snel dat ik bij veel dingen problemen had, ik ben toen de hele serv
 ## Verder met de functies
 
 Na de opzet van Cyd en het uitpluizen van de server.js ben ik verder gegaan met uitwerken van de functies. Veel principes kwamen vaak terug zoals het parsen van de data door bijvoorbeeld van een spatie een underscore te maken of het fetchen van de data. De functies die nu in de applicatie zitten zijn de random gegenereerde ingrediënten op de homepage, het opzoeken van ingrediënten in de search bar met een autocomplete functie en de detailpagina's van de ingrediënten met daarin de bijhorende images, nutrients en eigen gemaakte labels zoals rich in protein of fiber. 
+
+## Conclusie
+
+Ik vind het jammer dat ik door tijdsnood en een slechte planning naar mijn idee 'the bare minimum' heb kunnen doen. Toen ik aan deze opdracht begon wou ik graag alle functies uitwerken en er een 'echte webapp' van maken. Zoals ik net al zei had ik achteraf beter kunnen beginnen met de back-end om dit te bereiken en had ik toch misschien voor een ander idee / API gekozen. De API had hier en daar wat errors en de documentatie was vaak niet helemaal helder, dat maakt het toch minder lekker werken, zeker omdat ik al moeite had met dit vak de vorige keer. Verder heb ik wel veel geleerd over het gebruik van een API, het maken van HTTP requests en hoe een ontwikkelingsserver als Vite werkt.
